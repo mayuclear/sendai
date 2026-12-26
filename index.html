@@ -13,7 +13,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
 <script>window.MC_STAFF=/[?&]staff=1/.test(location.search)||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-window.fbq=function(){}; 
 window.GADS_ID='AW-16678477047'; 
 window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
 if(!window.MC_STAFF&&window.GADS_ID){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+window.GADS_ID;document.head.appendChild(g);gtag('js',new Date());gtag('set','linker',{domains:['yoyaku.deedcore.net']});gtag('config',window.GADS_ID);}
@@ -184,6 +183,7 @@ a{color:inherit;text-decoration:none}
 .coupon .check::before{content:"＼ ";color:var(--gold)} .coupon .check::after{content:" ／";color:var(--gold)}
 .coupon .cta{margin-top:8px}
 .coupon .cta strong{font-size:20px;letter-spacing:.02em}
+@media (max-width:389px){.cta strong{font-size:22px;letter-spacing:.03em;white-space:nowrap}.cta strong::after{margin-left:8px}.coupon .cta strong{font-size:18px;letter-spacing:0}}
 
 
 .cmp{width:100%;border-collapse:collapse;margin-top:22px;font-size:13px;table-layout:fixed}
@@ -380,7 +380,7 @@ a{color:inherit;text-decoration:none}
 
 
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.fv2 .gift-top{margin:0 0 10px;background:linear-gradient(110deg,#b23b3b,#d0503f);color:#fff;border-radius:4px;padding:8px 10px 7px;text-align:center;line-height:1.35;box-shadow:0 3px 10px rgba(178,59,59,.25)}
+.fv2 .gift-top{display:block;margin:0 0 10px;background:linear-gradient(110deg,#b23b3b,#d0503f);color:#fff;border-radius:4px;padding:8px 10px 7px;text-align:center;line-height:1.35;box-shadow:0 3px 10px rgba(178,59,59,.25)}
 .fv2 .gift-top b{display:inline-block;font-size:12px;letter-spacing:.08em;background:#fff;color:#b23b3b;padding:1px 10px;border-radius:2px}
 .fv2 .gift-top p{font-family:var(--serif);font-weight:700;font-size:21px;margin-top:4px;white-space:nowrap}
 .fv2 .gift-top em{font-style:normal;color:#ffe9a8}
@@ -420,7 +420,7 @@ a{color:inherit;text-decoration:none}
 .fv2 .g3 .shield{width:30px;height:30px}
 @media(max-width:375px){.fv2 .g3 b{font-size:14px}.fv2 .g3 b em{font-size:11px}.fv2 .g3 small{font-size:9px}}
 .fv2 .ba-top img{height:188px}
-[data-go]{cursor:pointer;-webkit-tap-highlight-color:rgba(27,47,110,.08)}
+a.fv-link{color:inherit;text-decoration:none;-webkit-tap-highlight-color:rgba(27,47,110,.08)}
 
 .fv2 .g3 b{font-size:14.5px}
 .promise .lead1{font-size:21px;white-space:nowrap}
@@ -441,15 +441,15 @@ a{color:inherit;text-decoration:none}
 </header>
 
 <section class="fv fv2" id="top">
-  <div class="gift gift-top" data-go="fv_gift" role="link" tabindex="0"><b>このページからのご予約で</b><p>選べるWAX脱毛<em>1か所プレゼント</em></p><small>もみあげの内側 or 目元〜こめかみの間（ご来店時にお選びください）</small></div>
+  <a class="gift gift-top fv-link" href="https://yoyaku.deedcore.net/?ad=1&amp;store=sendai&amp;coupon=CP00000013044736" data-cta="fv_gift"><b>このページからのご予約で</b><p>選べるWAX脱毛<em>1か所プレゼント</em></p><small>もみあげの内側 or 目元〜こめかみの間（ご来店時にお選びください）</small></a>
   <div class="chips"><span class="c-gold" id="chip">男性専門</span><span>仙台駅 徒歩4分</span><span>口コミ <b>4.9</b><i>★</i><sup class="ref">※2</sup></span></div>
   <script>(function(t,u){if(t&&Date.now()<Date.parse(u))document.getElementById("chip").textContent=t;})("","");</script>
   <h1 class="vh">眉毛を整えて、清潔感アップ。メンズ眉毛サロン マユクリア仙台店</h1>
   <div class="ba-top"><img src="img/fv_ba_zoomA2.webp" alt="施術前と施術後（2名・眉のアップ）" width="720" height="384"><sup class="ref">※3</sup></div>
-  <div class="offer" data-go="fv_offer" role="link" tabindex="0">
+  <a class="offer fv-link" href="https://yoyaku.deedcore.net/?ad=1&amp;store=sendai&amp;coupon=CP00000013044736" data-cta="fv_offer">
     <div class="o-l"><span class="o-tag">初回限定</span><span class="o-menu">美眉ワックス＋毛量調整<small>（カット＋間引き込）</small></span></div>
     <div class="o-r"><p class="was2"><span>通常価格</span><s>¥5,500</s></p><p class="now2"><span class="off">1,000円OFF</span><span class="lbl">特別価格</span></p><b><i>¥</i>4,500</b><small>税込</small></div>
-  </div>
+  </a>
   <div class="g3"><span class="shield" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2.5l7.5 3v5.6c0 4.6-3.1 8.6-7.5 10.4-4.4-1.8-7.5-5.8-7.5-10.4V5.5z" fill="#1b2f6e"/><path d="M8.2 12.2l2.6 2.6 5-5.2" fill="none" stroke="#e8d3a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="g3t"><b>仕上がりに納得できなければ、<br>料金は全額お返しします</b><small>ご来店から8日以内のご連絡で、理由は問いません</small></span></div>
   <a class="cta shine" href="https://yoyaku.deedcore.net/?ad=1&amp;store=sendai&amp;coupon=CP00000013044736" data-cta="fv">
     <span class="in"><small>24時間WEB予約OK｜1分で完了</small><strong>今すぐ予約する</strong></span>
@@ -460,8 +460,8 @@ a{color:inherit;text-decoration:none}
 <section id="mayuclear-concerns" class="pad" aria-labelledby="mayuclear-concerns-title"><div class="section-heading"><p class="en">YOUR CONCERNS</p><h2 id="mayuclear-concerns-title">こんな<span>お悩み、</span><br>ありませんか？</h2><p>整えたい。でも、どうしたらいいかわからない。</p></div><div class="concern-list"><div><span class="concern-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40"><g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M11 39q1-11 13-11t13 11M15 19a9 9 0 1 1 18 0a9 9 0 1 1-18 0"/><path d="M21 16q1-4 5-2q4 2-1 5v2M25 24v.1"/></g></svg></span><p>自分に似合う<br><b>眉毛が<br>わからない</b></p></div><div><span class="concern-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40"><g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17q13-10 31-2l-2 4q-17-5-29 2z"/><path d="M10 31q13-10 27 0M16 28q0 10 9 10q8 0 8-9"/><path d="M40 28v6M40 38v.1"/></g></svg></span><p>眉毛が濃くて<br><b>野暮ったく<br>見える</b></p></div><div><span class="concern-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40"><g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="34" r="5"/><circle cx="30" cy="34" r="5"/><path d="M16 30L34 10M27 30L11 10M22 22l-2 3"/></g></svg></span><p>自己処理で<br><b>失敗した<br>ことがある</b></p></div></div></section>
 <section class="sec solve-sec">
   <div class="solve">
-    <p class="s1">その悩み、プロなら</p>
-    <p class="s2">1回で印象が変わります。</p>
+    <p class="s1">その悩み、プロにご相談ください。</p>
+    <p class="s2">眉毛を整えると、<br>印象が変わります。</p>
     <p class="s3">全国23店舗のメンズ眉毛専門サロン<br>「マユクリア」</p>
   </div>
 </section>
@@ -568,7 +568,7 @@ a{color:inherit;text-decoration:none}
     <p class="label">YOUR FIRST VISIT</p>
     <h2 class="h2">ご来店の流れ</h2>
     <ol class="steps">
-      <li><span class="n">01</span><div><b>予約</b><p>予約サイトで日時とクーポンを選択。</p></div></li>
+      <li><span class="n">01</span><div><b>予約</b><p>予約ページで日時を選択。<br>クーポンは選ばれています。</p></div></li>
       <li><span class="n">02</span><div><b>カウンセリング</b><p>眉毛のお悩みや、<br>なりたい印象をお伺いします。</p></div></li>
       <li><span class="n">03</span><div><b>オーダーメイド デザイン提案</b><p>骨格に合わせて設計。<br>鏡で形を確認します。</p></div></li>
       <li><span class="n">04</span><div><b>WAX施術</b><p>不要な毛を除去し、輪郭を整えます。</p></div></li>
@@ -621,6 +621,7 @@ a{color:inherit;text-decoration:none}
       <dt>道順</dt><dd>仙台駅西口を出て、AER（アエル）方面へ。AER前の交差点を「ローソン仙台高速バスセンター店」の方向へ曲がり、広瀬通沿いをまっすぐ進みます。東映堂仙台ビルの3階へお越しください。</dd>
       <dt>住所</dt><dd>宮城県仙台市青葉区中央１丁目６ー２５<br>東映堂仙台ビル３Ｆ</dd>
       <dt>営業時間</dt><dd>平日 11:00〜20:00<br>土日祝 10:00〜19:00</dd>
+      <dt>支払い方法</dt><dd>現金／クレジットカード／QR決済／<br>交通系電子マネー／iD／QUICPay</dd>
     </dl>
   </div>
 </section>
@@ -660,28 +661,6 @@ a{color:inherit;text-decoration:none}
 <div class="sticky"><div><small>初回限定</small><b><i>¥</i>4,500<span>税込</span></b></div><a class="shine" href="https://yoyaku.deedcore.net/?ad=1&amp;store=sendai&amp;coupon=CP00000013044736" data-cta="sticky"><span class="sticky-button-copy"><small>24時間WEB予約OK｜1分で完了</small><span class="sticky-button-title">空席確認・予約する</span></span><span class="sticky-button-arrow" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M3 1.5 6.6 5 3 8.5" fill="none" stroke="#172e59" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
 
 </div>
-<script>
-document.querySelectorAll('a[data-cta]').forEach(function(a){
-  a.addEventListener('click',function(ev){
-    if(typeof fbq!=='function')return;
-    ev.preventDefault();
-    var go=function(){location.href=a.href};
-    try{fbq('track','Lead',{content_name:a.dataset.cta});}catch(e){}
-    setTimeout(go,300);
-  });
-});
-document.querySelectorAll('[data-go]').forEach(function(el){
-  var open=function(){
-    var href=document.querySelector('a[data-cta="fv"]').href;
-    var go=function(){location.href=href};
-    if(typeof fbq!=='function'){go();return;}
-    try{fbq('track','Lead',{content_name:el.dataset.go});}catch(e){}
-    setTimeout(go,300);
-  };
-  el.addEventListener('click',open);
-  el.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();open();}});
-});
-</script>
 <script>
 (function(){var s=document.querySelector('.sticky'),c=document.querySelector('.fv .cta');if(!s||!c||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(e){s.classList.toggle('is-hidden',e[0].isIntersecting)}).observe(c);})();
